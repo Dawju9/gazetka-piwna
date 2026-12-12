@@ -1,14 +1,14 @@
 {
   "meta": {
     "title": "Gazetka Piwna",
-    "generatedAt": "2026-12-12T15:42:54.730Z",
-    "weekStart": "2026-12-05T15:42:54.730Z",
-    "weekEnd": "2026-12-12T15:42:54.730Z",
+    "generatedAt": "2026-12-12T15:50:55.951Z",
+    "weekStart": "2026-12-05T15:50:55.951Z",
+    "weekEnd": "2026-12-12T15:50:55.951Z",
     "edition": 50,
     "year": 2026,
     "printDate": "12 grudnia 2026",
-    "articleCount": 68,
-    "sourceCount": 41,
+    "articleCount": 70,
+    "sourceCount": 43,
     "repository": "",
     "branch": "",
     "note": "Nagłówki, daty i linki pochodzą z kanałów RSS Google News. Gazetka nie generuje treści informacyjnej.",
@@ -79,6 +79,7 @@
       "title": "IPA & Ale",
       "label": "IPA & Ale",
       "articleIds": [
+        "1vvjmiv",
         "1ptixsf",
         "1eh1k35",
         "0ofdify",
@@ -113,11 +114,11 @@
         "0iqc5ig",
         "1foojxj",
         "1k2tkmt",
-        "1vvjmiv",
         "1wox64g",
         "0rhuvwa",
         "1fpdk96",
         "0spez74",
+        "1vvjmiv",
         "1ptixsf",
         "1wt1l44",
         "0i2daft",
@@ -137,9 +138,11 @@
         "1gnvtyc",
         "1yi8bjz",
         "0320dqg",
+        "1iw66rh",
         "1uhq23r",
         "0qjjd47",
         "0z98g06",
+        "0wojdny",
         "0ryge06",
         "095qdlo",
         "001kwi2",
@@ -175,7 +178,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 105.18755625,
+      "score": 105.087301875,
       "position": 0,
       "googleUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ0pfTkxQRHN3blpjZVJmeVlUUFRMUFZmc1NCWjhLM2U1eEJjUFVNekV5REx1TjlRTm1PYTdfVnUySWN1eFhHd3oxLXRPTllqZ0xSZXFwdjVIQ2FhYjA3RjJjZE1KcTBGX1JYaVZqMHBQeXhNdHB1TTMyZ2Qwaktfa0FxWG0?oc=5",
       "image": "assets/img/0h36s73.jpg",
@@ -191,7 +194,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 102.36693125,
+      "score": 102.266676875,
       "position": 1,
       "googleUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUdrNmVwOWlRSV94eHlmUnRRcmQ4LUJ3Y2JNeUFNeDh5YjI4WXhYZ0EzNndjeGJUbEJmZ3V4N0JFVkVabUFjVEFWdHpoVGZnQjlzdkRlZmtvVUp2ZnRoZU0xMEd0ZXZDVjJxdG9rQzlObnYzTUg5ZExDLWVvcGQwMVRHaw?oc=5",
       "image": "assets/img/1r76a4m.jpg",
@@ -207,7 +210,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 98.29901458333333,
+      "score": 98.19876020833334,
       "position": 2,
       "googleUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbG50SzB5TldFUFBZOVpPOHl3ZzVkaUVZajVFeXdwUTdZLTJJS1ZEcndSclV5eEhUSG8zMjd2UlhIcFRYSFlsYnBfdzZMSzJlTHpKMU1teWdBQnctOFFpQTRxeWZPbXNxd1FaMWJXMkNyVVhIVU1mb0RaVlRkTnNHN0xzU2FRQmlOaXFGUFBRN0JhVUF4bFFsalZpVdIBoAFBVV95cUxNekplR0JuVEdJX3hNYzJyOEtCNjN4bUc0cU9IWjRrMHp1U2FJa0ZRc1JwcEZia2pWVXBVMHRROG4wVldMWTZ0Unc0eWhuZmlpQkZsMWVQQTBkR0Vkd3AzQ0Q0TjR3ZWFvMndQcDlyZW5QQzVMaUtHcm84NW9USk15NEpiWXRWdkwzR05KVGRXcjUyNE9zakh5RUFPSTdvQnJ3?oc=5",
       "image": "assets/img/0w6pgpd.jpg",
@@ -223,7 +226,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 94.71359791666667,
+      "score": 94.61334354166667,
       "position": 3,
       "googleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CYVc3V3ZMcTh6Q1RWRzZ4Q3R3X3hCcjBEYVdoWVAyYmZ1MGROZXV4bU5sZC1pRjN2T0JjSXgtMU1FNHlkMUV3RDVoODlXMFNmWFh3R1ktc0ViSXlpRkE5OXN3M1hnRVg4VlRqVXN3?oc=5",
       "image": "assets/img/0b3v1mc.jpg",
@@ -239,7 +242,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 94.67609791666666,
+      "score": 94.57584354166667,
       "position": 4,
       "googleUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTkJudXRsQ3BYUmJ0dy1Oc2xadHJoUVZFbkNCal8wdEhERlNraU5OTHVJMGZLRkVIT1I3RHZmUFZvZXBNN1B5eW5PLTBhSFdMbU80TVJGZXRTMUV6TDU5SFVGSVFibDNBRlc3UmdFdE9TUEl3NjlPbGV6dUhKb2M1NXVDUFRrN0oyN3paeEp0SzAzSDRCd3pGVWR5Z2VyMGllY0FRUEV0NXlsalV4LXF4MElB?oc=5",
       "image": "assets/img/1msf507-logo.png",
@@ -255,7 +258,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 93.64797291666667,
+      "score": 93.54771854166667,
       "position": 5,
       "googleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nUlNVVklXVWpMY1I3czFqYUhHUTZ2UXprZXhCMXFyNGhlY2MxQlZkT1dyTkZ0a3dOOWlocFp5MnFfR3JLWjIwUFZXZFY4SlBQQlA3N2FCS0c5NjAzbnFHTjZOSVpUX0FKYTB1OVFNZXg?oc=5",
       "image": "assets/img/0fc8t4o.webp",
@@ -271,7 +274,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 93.36359791666666,
+      "score": 93.26334354166667,
       "position": 6,
       "googleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT2ZjMWpUNzg4X2V4ODZJN2UtdkFkTkh2d1E4N0l1SzBfd1BfOU5XTnBSS1YtZ2ZRbm1nRURhYUtEYlVET1R6SGFZT2VIWTk1aFE5NTZpYU9UN0RSblQwRnFvbTFNTV9lZFNWLWM3cnotMkZtbVNwNHJZYk9nZWxURS03eU82NlpxeDNWeXk5M0V3b3FCOEtKZGx3?oc=5",
       "image": "assets/img/1464hbk-logo.png",
@@ -287,7 +290,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 93.06359791666667,
+      "score": 92.96334354166666,
       "position": 7,
       "image": null
     },
@@ -301,7 +304,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 91.90213958333334,
+      "score": 91.80188520833333,
       "position": 8,
       "image": null
     },
@@ -315,7 +318,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 88.87151458333334,
+      "score": 88.77126020833333,
       "position": 9,
       "image": null
     },
@@ -329,7 +332,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 87.24568125,
+      "score": 87.145426875,
       "position": 10,
       "image": null
     },
@@ -343,7 +346,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 86.60172291666666,
+      "score": 86.50146854166667,
       "position": 11,
       "image": null
     },
@@ -357,7 +360,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 86.38859791666667,
+      "score": 86.28834354166666,
       "position": 12,
       "image": null
     },
@@ -371,7 +374,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 84.34380625,
+      "score": 84.243551875,
       "position": 13,
       "image": null
     },
@@ -385,7 +388,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 81.22401458333333,
+      "score": 81.12376020833334,
       "position": 14,
       "image": null
     },
@@ -399,7 +402,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 76.84026458333334,
+      "score": 76.74001020833333,
       "position": 15,
       "image": null
     },
@@ -413,7 +416,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 76.68005625,
+      "score": 76.579801875,
       "position": 16,
       "image": null
     },
@@ -427,7 +430,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 76.14193125,
+      "score": 76.04167687500001,
       "position": 17,
       "image": null
     },
@@ -441,7 +444,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 76.03380625,
+      "score": 75.933551875,
       "position": 18,
       "image": null
     },
@@ -455,22 +458,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 73.78734791666666,
+      "score": 73.68709354166667,
       "position": 19,
-      "image": null
-    },
-    {
-      "id": "1vvjmiv",
-      "title": "12 Winter And Holiday Beers, Ranked",
-      "source": "Tasting Table",
-      "sourceUrl": "https://www.tastingtable.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBVU9ua3hBWHFKVjlKR3EyTU9CckhibG5vZ3ZmRkRsbHVlX1BOM0w5U1dQN0pXSnlrQWplNThkOEs5Ni1hdDlVdjVfSkh6NGxmLWVNZVRVT3d4TVpGb3BkbGtEUFlQNEFhbnBjeXhOenNpbHZKTFNWQVhn?oc=5",
-      "publishedAt": "2026-12-10T17:20:00.000Z",
-      "category": "swiat-piwa",
-      "categoryName": "Świat piwa",
-      "related": [],
-      "score": 73.21359791666666,
-      "position": 20,
       "image": null
     },
     {
@@ -483,7 +472,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 72.98859791666666,
+      "score": 72.88834354166667,
       "position": 21,
       "image": null
     },
@@ -497,7 +486,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 72.96713958333333,
+      "score": 72.86688520833333,
       "position": 22,
       "image": null
     },
@@ -511,7 +500,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 72.85755625,
+      "score": 72.757301875,
       "position": 23,
       "image": null
     },
@@ -525,9 +514,25 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 72.73943125,
+      "score": 72.639176875,
       "position": 24,
       "image": null
+    },
+    {
+      "id": "1vvjmiv",
+      "title": "12 Winter And Holiday Beers, Ranked",
+      "source": "Tasting Table",
+      "sourceUrl": "https://www.tastingtable.com",
+      "url": "https://www.tastingtable.com/2341925/best-winter-holiday-beers-ranked/",
+      "publishedAt": "2026-12-10T17:20:00.000Z",
+      "category": "ipa-ale",
+      "categoryName": "IPA & Ale",
+      "related": [],
+      "score": 71.11334354166667,
+      "position": 20,
+      "googleUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBVU9ua3hBWHFKVjlKR3EyTU9CckhibG5vZ3ZmRkRsbHVlX1BOM0w5U1dQN0pXSnlrQWplNThkOEs5Ni1hdDlVdjVfSkh6NGxmLWVNZVRVT3d4TVpGb3BkbGtEUFlQNEFhbnBjeXhOenNpbHZKTFNWQVhn?oc=5",
+      "image": "assets/img/1vvjmiv.jpg",
+      "imageKind": "photo"
     },
     {
       "id": "1ptixsf",
@@ -539,7 +544,7 @@
       "category": "ipa-ale",
       "categoryName": "IPA & Ale",
       "related": [],
-      "score": 67.96359791666667,
+      "score": 67.86334354166667,
       "position": 25,
       "googleUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaTAxbGtDZXRrZ2t4TmZUQWtSdWVuVEdwbkVPRFZnZDZqcDk0QVRnSE5mVUVjSDkzLWYxTDRuYTU1dW5Rdmo5U3VwcnVrUWdJQkE4NHo0M2NEZEVMR0VpRG82LXQ5OUNfMHNhRU1oRG5taGw0Y3FWcGVRY1lVNXBvbHVsQXM1MU80N00xYXpmVG9QRktRUlRqLUFJVXQ5SWlDN1pTUDlXQ1B6VDNiS1hxc1gxYTVzUDJ0dGRpcEZNV1JDYjk4TEdIVVdibWZaNjA?oc=5",
       "image": "assets/img/1ptixsf-logo.png",
@@ -555,7 +560,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 66.46672291666667,
+      "score": 66.36646854166666,
       "position": 26,
       "image": null
     },
@@ -569,7 +574,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 66.34255625,
+      "score": 66.24230187500001,
       "position": 27,
       "image": null
     },
@@ -583,7 +588,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 64.34505625,
+      "score": 64.24480187500001,
       "position": 28,
       "image": null
     },
@@ -597,7 +602,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 60.98568125,
+      "score": 60.885426875,
       "position": 29,
       "image": null
     },
@@ -611,7 +616,7 @@
       "category": "ipa-ale",
       "categoryName": "IPA & Ale",
       "related": [],
-      "score": 58.55776458333333,
+      "score": 58.45751020833333,
       "position": 30,
       "googleUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON2dpUVR5a2U4WlAxME81cHlXb3FfXzdvdDVVQnNMb1M3X25YcTllS19Cbm5VaEFrY0dnM29BNXplSTZZWDJReHZ5MUtBdmx2dWI1TkRuNnoxUGRzUDdmNGdxdkVHWjRTSnEzOEJMVTNKVzlLRmROeGVrZVV2NUJ1WGVGVHUxRFlUNmFTRmw0Yw?oc=5",
       "image": "assets/img/1eh1k35-logo.png",
@@ -627,7 +632,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 57.37693125,
+      "score": 57.27667687500001,
       "position": 31,
       "image": null
     },
@@ -641,7 +646,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 55.89318125,
+      "score": 55.792926875,
       "position": 33,
       "image": null
     },
@@ -655,7 +660,7 @@
       "category": "ipa-ale",
       "categoryName": "IPA & Ale",
       "related": [],
-      "score": 55.01422291666667,
+      "score": 54.91396854166666,
       "position": 32,
       "googleUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM1RIc2cxMG9yanI3Zy1wWkdwLUxWQWd0WXBEdi02UlBJeW9zUlhZeDJsek11OWlCejRtb3JzeW93dXMybkJxdDFUZmRxRzZjc0JpS0RNRzV4ZlMwdS1QY3VuVUhWTlJ4QUljVXJjOWd3cFlnVVdQNnRXVXVSZkNxME12LWViUVJJbGVOTThfcW9OMTFEeWdNemtZa3gtNnF5S2FVdFBsYw?oc=5",
       "image": "assets/img/0ofdify.webp",
@@ -671,7 +676,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 54.99088958333334,
+      "score": 54.890635208333336,
       "position": 34,
       "image": null
     },
@@ -685,7 +690,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 53.49151458333334,
+      "score": 53.391260208333335,
       "position": 35,
       "image": null
     },
@@ -699,7 +704,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 52.55109791666666,
+      "score": 52.450843541666664,
       "position": 36,
       "image": null
     },
@@ -713,7 +718,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 50.46359791666667,
+      "score": 50.363343541666666,
       "position": 37,
       "image": null
     },
@@ -727,7 +732,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 48.295889583333334,
+      "score": 48.19563520833333,
       "position": 38,
       "image": null
     },
@@ -741,7 +746,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 48.21359791666667,
+      "score": 48.113343541666666,
       "position": 39,
       "image": null
     },
@@ -755,7 +760,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 47.17193125,
+      "score": 47.071676875,
       "position": 41,
       "image": null
     },
@@ -769,7 +774,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 46.79255625,
+      "score": 46.692301875,
       "position": 42,
       "image": null
     },
@@ -783,7 +788,7 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 46.56276458333333,
+      "score": 46.46251020833334,
       "position": 43,
       "image": null
     },
@@ -797,11 +802,25 @@
       "category": "ipa-ale",
       "categoryName": "IPA & Ale",
       "related": [],
-      "score": 45.54755625,
+      "score": 45.447301875,
       "position": 40,
       "googleUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0VqQUY3TmppVmFMOFphTlZocEhCZDBiMWVmMFFjaWluU1dSYW0zejU4SThMaXJtdGhmUG1KVnVFQXM3ZW5tMHRWZHROUUIzREkzSjM4a2pKbUtNYWEzMnoybUE3MC03QUJneHZEcmVMeHJ4dV9ZMDdKZUwxbjVOdXdiNE45SFhTUkpwN3BTeDJJdzhIOVNQWXF4cktoS1dTZlpZS2l3WQ?oc=5",
       "image": "assets/img/0320dqg-logo.png",
       "imageKind": "logo"
+    },
+    {
+      "id": "1iw66rh",
+      "title": "Brewer Spotlight: Nathan Munt on what it means to brew unapologetically",
+      "source": "Beer & Brewer",
+      "sourceUrl": "https://www.beerandbrewer.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGRQQjdqS2JscXdhYUp4a2hrT0NvbjhJM1VKeFZzRTdQMUtKRmpkc2xqYlM2SHphRUdNQWliTEZURExVRXktZGdJYnktOU1NbTMyT0hIR1Y3WlFvNkMwQXJDQ0tfejl4LXY4b2I4NV8xenpwRXFyc1pOOWlRWlY0ci1YSkFtNDNLY3NWNFAtNFhDYU9ITEwwQ2RSTXlGUUJ1Zi1R?oc=5",
+      "publishedAt": "2026-12-09T03:06:19.000Z",
+      "category": "swiat-piwa",
+      "categoryName": "Świat piwa",
+      "related": [],
+      "score": 44.442301875,
+      "position": 44,
+      "image": null
     },
     {
       "id": "1uhq23r",
@@ -813,8 +832,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 41.71359791666666,
-      "position": 44,
+      "score": 41.613343541666666,
+      "position": 45,
       "image": null
     },
     {
@@ -827,8 +846,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 41.551931249999996,
-      "position": 45,
+      "score": 41.451676875000004,
+      "position": 46,
       "image": null
     },
     {
@@ -841,8 +860,22 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 39.23838958333333,
-      "position": 46,
+      "score": 39.13813520833334,
+      "position": 47,
+      "image": null
+    },
+    {
+      "id": "0wojdny",
+      "title": "16 Beer Events Brewing in Milwaukee This Week: Dec. 9-13",
+      "source": "Milwaukee Magazine",
+      "sourceUrl": "https://www.milwaukeemag.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbENDY2t4ZUE5QURBQ1NCMDNDRWw2TmptMW14SjZ5RHg3UVptY3FSa20zNUVRODdIREpucW9yMWg5eERLSV9xZ0ZNRGgxOHBtRDZ1UTlFLUZpa0gydnRDbGcwS0VFZjh3OFpDbWhsREEwRWNnZ2txU0lwZkNFY00yZFBqVUZ3a1ZBZ1ZRUQ?oc=5",
+      "publishedAt": "2026-12-08T18:08:19.000Z",
+      "category": "swiat-piwa",
+      "categoryName": "Świat piwa",
+      "related": [],
+      "score": 37.717301875000004,
+      "position": 48,
       "image": null
     },
     {
@@ -855,8 +888,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 36.88484791666667,
-      "position": 47,
+      "score": 36.784593541666666,
+      "position": 49,
       "image": null
     },
     {
@@ -869,8 +902,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 35.86755625000001,
-      "position": 48,
+      "score": 35.767301875,
+      "position": 50,
       "image": null
     },
     {
@@ -883,8 +916,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 35.08859791666667,
-      "position": 49,
+      "score": 34.988343541666666,
+      "position": 51,
       "image": null
     },
     {
@@ -897,8 +930,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 35.01359791666667,
-      "position": 50,
+      "score": 34.91334354166668,
+      "position": 52,
       "image": null
     },
     {
@@ -911,8 +944,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 34.876097916666666,
-      "position": 51,
+      "score": 34.77584354166666,
+      "position": 53,
       "image": null
     },
     {
@@ -925,8 +958,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 34.74526458333334,
-      "position": 52,
+      "score": 34.64501020833333,
+      "position": 54,
       "image": null
     },
     {
@@ -939,8 +972,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 33.96359791666667,
-      "position": 54,
+      "score": 33.863343541666666,
+      "position": 56,
       "image": null
     },
     {
@@ -953,8 +986,8 @@
       "category": "ipa-ale",
       "categoryName": "IPA & Ale",
       "related": [],
-      "score": 32.049639583333345,
-      "position": 53,
+      "score": 31.94938520833334,
+      "position": 55,
       "googleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90OXlwaHhZNVJuYTZnSFBQUHZRdnFVRzVwNVZxRzhiZW4tRG9Lck9GTDFlSkZzNW9PRno5dmZRNERLMDc4a3ZFaDJQOFg4aHVjZ2h1MWoxd0JNQ2ctRWE1aXYwWlhhaDNGVTVVZnBOczc?oc=5",
       "image": "assets/img/1xcqvra.jpg",
       "imageKind": "photo"
@@ -969,8 +1002,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 31.324639583333337,
-      "position": 55,
+      "score": 31.22438520833333,
+      "position": 57,
       "image": null
     },
     {
@@ -983,8 +1016,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 30.350472916666675,
-      "position": 56,
+      "score": 30.25021854166667,
+      "position": 58,
       "image": null
     },
     {
@@ -997,8 +1030,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 22.775056250000006,
-      "position": 57,
+      "score": 22.674801875,
+      "position": 59,
       "image": null
     },
     {
@@ -1011,8 +1044,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 21.012764583333336,
-      "position": 58,
+      "score": 20.91251020833333,
+      "position": 60,
       "image": null
     },
     {
@@ -1025,8 +1058,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 21.012764583333336,
-      "position": 59,
+      "score": 20.91251020833333,
+      "position": 61,
       "image": null
     },
     {
@@ -1039,8 +1072,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 21.012764583333336,
-      "position": 60,
+      "score": 20.91251020833333,
+      "position": 62,
       "image": null
     },
     {
@@ -1053,8 +1086,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 15.423389583333332,
-      "position": 61,
+      "score": 15.323135208333326,
+      "position": 63,
       "image": null
     },
     {
@@ -1067,8 +1100,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 13.715264583333322,
-      "position": 62,
+      "score": 13.61501020833333,
+      "position": 64,
       "image": null
     },
     {
@@ -1081,8 +1114,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 12.412347916666675,
-      "position": 63,
+      "score": 12.31209354166667,
+      "position": 65,
       "image": null
     },
     {
@@ -1096,7 +1129,7 @@
       "categoryName": "Świat piwa",
       "related": [],
       "score": 8,
-      "position": 65,
+      "position": 67,
       "image": null
     },
     {
@@ -1110,7 +1143,7 @@
       "categoryName": "Świat piwa",
       "related": [],
       "score": 8,
-      "position": 66,
+      "position": 68,
       "image": null
     },
     {
@@ -1124,7 +1157,7 @@
       "categoryName": "Świat piwa",
       "related": [],
       "score": 8,
-      "position": 67,
+      "position": 69,
       "image": null
     },
     {
@@ -1138,7 +1171,7 @@
       "categoryName": "IPA & Ale",
       "related": [],
       "score": 6,
-      "position": 64,
+      "position": 66,
       "googleUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa0FwS0dzckFuYmo4VTloYnhFS3ZTQS1MZG8yeUItQlB1NUx0Z1prTkdkVGc2Z3JZSTlrYUVSNnRRODlVMjBWbHlRZmF2Wl9jN2drM0phZmY5RFg3R2ExSWhMZXdpOGpKRTFadXZUUDcxTW9uT0VWbExFZTZFU3BZdm1QR2pwWEw0RUlR?oc=5",
       "image": "assets/img/146a8zo.jpg",
       "imageKind": "photo"
