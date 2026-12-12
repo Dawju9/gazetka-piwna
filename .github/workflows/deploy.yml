@@ -1,4 +1,4 @@
-name: Gazeta — build i deploy GitHub Pages
+name: Gazetka Piwna — build i deploy GitHub Pages
 
 on:
   push:
