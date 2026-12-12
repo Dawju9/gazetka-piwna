@@ -14,13 +14,27 @@ const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
 const NOW = new Date();
 
 const FEEDS = [
-  { id: 'premiery', name: 'Premiery', query: 'nowe piwo premiera browar', hl: 'pl', gl: 'PL', ceid: 'PL:pl', priority: 6, limit: 16 },
-  { id: 'kraft-polska', name: 'Kraft Polska', query: 'piwo kraftowe polski browar nowość', hl: 'pl', gl: 'PL', ceid: 'PL:pl', priority: 5, limit: 14 },
-  { id: 'swiat-piwa', name: 'Świat piwa', query: 'new craft beer release brewery', hl: 'en-US', gl: 'US', ceid: 'US:en', priority: 4, limit: 14 },
-  { id: 'ipa-ale', name: 'IPA & Ale', query: 'new IPA pale ale stout beer release', hl: 'en-US', gl: 'US', ceid: 'US:en', priority: 3, limit: 12 },
-  { id: 'lager-klasyki', name: 'Lager i klasyki', query: 'lager pilsner piwo nowość premiera', hl: 'pl', gl: 'PL', ceid: 'PL:pl', priority: 2, limit: 10 },
-  { id: 'wydarzenia', name: 'Rankingi i wydarzenia', query: 'najlepsze piwa ranking festiwal piwa konkurs', hl: 'pl', gl: 'PL', ceid: 'PL:pl', priority: 2, limit: 10 }
+  { id: 'premiery', name: 'Premiery', query: '"new beer release" OR "beer launch" brewery 2026', hl: 'en-US', gl: 'US', ceid: 'US:en', priority: 6, limit: 18 },
+  { id: 'kraft-polska', name: 'Kraft Polska', query: 'piwo kraftowe polski browar premiera nowość', hl: 'pl', gl: 'PL', ceid: 'PL:pl', priority: 5, limit: 16 },
+  { id: 'swiat-piwa', name: 'Świat piwa', query: 'craft brewery beer news new', hl: 'en-US', gl: 'US', ceid: 'US:en', priority: 4, limit: 18 },
+  { id: 'ipa-ale', name: 'IPA & Ale', query: 'new IPA stout pale ale sour beer release', hl: 'en-US', gl: 'US', ceid: 'US:en', priority: 4, limit: 14 },
+  { id: 'lager-klasyki', name: 'Lager i klasyki', query: 'new lager pilsner beer release brewery', hl: 'en-US', gl: 'US', ceid: 'US:en', priority: 3, limit: 12 },
+  { id: 'wydarzenia', name: 'Rankingi i wydarzenia', query: 'best beers ranking beer festival awards 2026', hl: 'en-US', gl: 'US', ceid: 'US:en', priority: 3, limit: 12 }
 ];
+
+const BEER_RE = /\b(beer|beers|brewery|brewing|brewer|piwo|piwa|piwne|piwny|piwem|browar|browaru|lager|pilsner|pils|ipa|ale|stout|porter|sour|gose|witbier|saison|tripel|dubbel|koźlak|kozlak|marzen|märzen|hefe|keg|taproom|untappd|chmiel|hops|brewmaster|pinta|neipa)\b/i;
+const NON_BEER_RE = /\b(cider|hard seltzer|seltzer|soda|cocktail|rtd|spirits|vodka|whisky|whiskey|wine bar|winery|wines?\b|wino|cannabis|thc|hemp|delta-?8|delta-?9|liquor|meadery|mead\b)\b/i;
+const BUSINESS_ONLY_RE = /\b(closes?|closing|shut(?:s|ting)? down|bankrupt|for sale|lawsuit|sues?|ban(?:ned|s)?|tax|tariff|strike|union|laws?\b|acquires?|acquisition|merger|investment|funding|grant|earnings|profit margin|market share|distribution deal|expand(?:s|ed|ing|sion)?|opens? new location|taproom double|headquarters|brewpub expansion)\b/i;
+const FOCUS_RE = /\b(premiera|premierę|nowość|nowosc|new release|launch(?:es|ed|ing)?|releases?|debuts?|introduces?|unveil(?:s|ed)?|limited edition|collab|collaboration|wypuszcza|wydaje|nowa puszka|new canned|arrives|hits shelves|ranking|best\b|top\b|award|awards|konkurs|festiwal|festival|medal|tasting|ranked|najlepsze|podsumowanie|picks|review|recenzja|piwo|beer|ipa|lager|stout|ale|pilsner|porter|sour)\b/i;
+
+function isBeerArticle(article) {
+  const hay = `${article.title} ${article.source} ${(article.related || []).map((r) => r.title).join(' ')}`;
+  if (!BEER_RE.test(hay)) return false;
+  if (NON_BEER_RE.test(hay)) return false;
+  // drop pure business/legal stories with no beer/product focus
+  if (BUSINESS_ONLY_RE.test(hay) && !/(new release|launch|debuts|introduces|unveil|nowe piwo|new beer|limited|collab|ipa|lager|stout|ale|pilsner|porter|sour|ranking|best beers|festival|award)/i.test(hay)) return false;
+  return FOCUS_RE.test(hay);
+}
 
 const feedUrl = (feed) =>
   `https://news.google.com/rss/search?q=${encodeURIComponent(feed.query + ' when:7d')}&hl=${feed.hl}&gl=${feed.gl}&ceid=${feed.ceid}`;
@@ -83,6 +97,39 @@ function parseRelated(description) {
   return items.slice(1, 4);
 }
 
+const CATEGORY_RULES = [
+  { id: 'kraft-polska', name: 'Kraft Polska', re: /\b(polska|polski|polskie|poland|polish|warszaw|krakow|kraków|wrocław|wroclaw|gdańsk|gdansk|poznań|poznan|łódź|lodz|śląsk|slask|browar polski|polskim browarze|polskich browar)\b/i },
+  { id: 'premiery', name: 'Premiery', re: /\b(premiera|premierę|nowość|nowosc|new release|launch(?:es|ed|ing)?|releases?|debuts?|introduces?|unveil(?:s|ed)?|nowe piwo|nowy piw|limited edition|collab|collaboration|wypuszcza|wydaje|na rynku|nowa puszka|new canned)\b/i },
+  { id: 'ipa-ale', name: 'IPA & Ale', re: /\b(double ipa|neipa|hazy ipa|west coast ipa|session ipa|ipa\b|ipas\b|pale ale|ale\b|ales\b|stout|porter|sour\b|sours\b|gose|weizen|pszeniczn|witbier|saison|tripel|dubbel|amber ale|brown ale|blonde ale|imperial stout)\b/i },
+  { id: 'lager-klasyki', name: 'Lager i klasyki', re: /\b(lager|pilsner|pils\b|helles|bock|koźlak|marzen|märzen|dark lager|jasne pełne|jasny lager|ciemny lager)\b/i },
+  { id: 'wydarzenia', name: 'Rankingi i wydarzenia', re: /\b(ranking|best\b|top\b|award|awards|konkurs|festiwal|festival|medal|tasting|ranked|najlepsze|podsumowanie|list|guide|picks|best beers)\b/i },
+  { id: 'swiat-piwa', name: 'Świat piwa', re: /\b(beer|beers|brewery|breweries|brewing|brewer|piwo|piwa|piwn|browar|craft beer|taproom)\b/i }
+];
+
+function classify(article, feed) {
+  const hay = `${article.title} ${article.source} ${(article.related || []).map((r) => r.title).join(' ')}`;
+  const matches = CATEGORY_RULES.filter((rule) => rule.re.test(hay));
+
+  let chosen = matches[0] || { id: feed.id, name: feed.name };
+  const hasLaunch = /\b(premiera|premierę|nowość|nowosc|new release|launch(?:es|ed|ing)?|releases?|debuts?|introduces?|unveil(?:s|ed)?|limited edition|collab|collaboration|wypuszcza|wydaje|nowa puszka|new canned|arrives|hits shelves)\b/i.test(hay);
+  const isStyle = matches.some((rule) => rule.id === 'ipa-ale' || rule.id === 'lager-klasyki');
+  const isEvent = matches.some((rule) => rule.id === 'wydarzenia');
+
+  if (hasLaunch && !isEvent) {
+    chosen = CATEGORY_RULES.find((rule) => rule.id === 'premiery');
+  } else if (isStyle) {
+    chosen = matches.find((rule) => rule.id === 'ipa-ale' || rule.id === 'lager-klasyki');
+  } else if (isEvent) {
+    chosen = CATEGORY_RULES.find((rule) => rule.id === 'wydarzenia');
+  } else if (matches[0]) {
+    chosen = matches[0];
+  }
+
+  article.category = chosen.id;
+  article.categoryName = chosen.name;
+  return article;
+}
+
 function parseFeed(xml, feed) {
   const blocks = xml.split('<item>').slice(1);
   const articles = [];
@@ -101,7 +148,7 @@ function parseFeed(xml, feed) {
 
     if (!title || !url || Number.isNaN(age) || age < -60 * 60 * 1000 || age > WEEK_MS) continue;
 
-    articles.push({
+    const article = {
       id: hashId(url),
       title,
       source,
@@ -113,7 +160,9 @@ function parseFeed(xml, feed) {
       related: parseRelated(tag(block, 'description')),
       ageHours: age / 3600000,
       categoryPriority: feed.priority
-    });
+    };
+    classify(article, feed);
+    if (isBeerArticle(article)) articles.push(article);
   }
 
   return articles;
@@ -151,8 +200,22 @@ function uniqueArticles(articles) {
     });
 }
 
+const CATEGORY_WEIGHT = {
+  premiery: 14,
+  'kraft-polska': 12,
+  'ipa-ale': 10,
+  'lager-klasyki': 8,
+  wydarzenia: 8,
+  'swiat-piwa': 4
+};
+
 function score(article) {
-  return Math.max(0, 100 - article.ageHours * 0.75) + article.related.length * 2 + article.categoryPriority * 2;
+  const hay = `${article.title} ${(article.related || []).map((r) => r.title).join(' ')}`.toLowerCase();
+  let bonus = CATEGORY_WEIGHT[article.category] || 0;
+  if (/(premiera|nowość|new release|launch|debut|limited|collab|nowe piwo)/i.test(hay)) bonus += 10;
+  if (/(ranking|best|top|award|festiwal|festival|najlepsze)/i.test(hay)) bonus += 6;
+  if (/(ipa|stout|lager|pils|ale|porter|sour|pszenic)/i.test(hay)) bonus += 3;
+  return Math.max(0, 100 - article.ageHours * 0.75) + article.related.length * 2 + article.categoryPriority * 2 + bonus;
 }
 
 const NEWS_UA = 'Mozilla/5.0 (compatible; GazetkaPiwna/1.0)';
@@ -423,7 +486,7 @@ async function main() {
 
     articles.sort((a, b) => b.score - a.score || a.position - b.position);
 
-    const quotas = { premiery: 28, 'kraft-polska': 24, 'swiat-piwa': 20, 'ipa-ale': 16, 'lager-klasyki': 12, wydarzenia: 12 };
+    const quotas = { premiery: 26, 'kraft-polska': 22, 'swiat-piwa': 18, 'ipa-ale': 16, 'lager-klasyki': 12, wydarzenia: 12 };
     const selected = [];
     const usedIds = new Set();
     FEEDS.forEach((feed) => {
