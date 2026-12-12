@@ -1,14 +1,14 @@
 {
   "meta": {
     "title": "Gazetka Piwna",
-    "generatedAt": "2026-12-12T15:57:39.441Z",
-    "weekStart": "2026-12-05T15:57:39.441Z",
-    "weekEnd": "2026-12-12T15:57:39.441Z",
+    "generatedAt": "2026-12-12T16:01:42.106Z",
+    "weekStart": "2026-12-05T16:01:42.106Z",
+    "weekEnd": "2026-12-12T16:01:42.106Z",
     "edition": 50,
     "year": 2026,
     "printDate": "12 grudnia 2026",
-    "articleCount": 36,
-    "sourceCount": 29,
+    "articleCount": 33,
+    "sourceCount": 26,
     "repository": "",
     "branch": "",
     "note": "Nagłówki, daty i linki pochodzą z kanałów RSS Google News. Gazetka nie generuje treści informacyjnej.",
@@ -47,12 +47,12 @@
       "title": "Strona 1",
       "label": "Czołówka",
       "articleIds": [
-        "0xatjqx",
         "1r76a4m",
         "0tfw4p0",
         "0ew9mo7",
         "1wox64g",
-        "12wtzpl"
+        "12wtzpl",
+        "0mi7x6z"
       ]
     },
     {
@@ -101,11 +101,8 @@
       "title": "Rankingi i wydarzenia",
       "label": "Rankingi i wydarzenia",
       "articleIds": [
-        "0xatjqx",
         "0tfw4p0",
         "0ew9mo7",
-        "1e4v7wm",
-        "13ndk65",
         "1vvjmiv",
         "1mohg40",
         "0zerk1y"
@@ -117,15 +114,12 @@
       "title": "Indeks",
       "label": "Wszystkie nowości",
       "articleIds": [
-        "0xatjqx",
         "1r76a4m",
         "0tfw4p0",
         "0ew9mo7",
         "1wox64g",
         "12wtzpl",
         "0mi7x6z",
-        "1e4v7wm",
-        "13ndk65",
         "1vvjmiv",
         "0swxj9b",
         "0iqc5ig",
@@ -158,22 +152,6 @@
   ],
   "articles": [
     {
-      "id": "0xatjqx",
-      "title": "10 Classic UK Beer Cities, Ranked Worst To Best",
-      "source": "https://www.islands.com/",
-      "sourceUrl": "https://www.islands.com",
-      "url": "https://www.islands.com/2338030/classic-uk-beer-cities-ranked/",
-      "publishedAt": "2026-12-12T13:30:00.000Z",
-      "category": "wydarzenia",
-      "categoryName": "Rankingi i wydarzenia",
-      "related": [],
-      "score": 118.154283125,
-      "position": 0,
-      "googleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPZnR3VkRwVVQ2Z0lGUmZhNzBqb2FBUXVHUXktV2pqYm80NEFmZng0b1dFZkZiZ0FSSzQ5dWhzOUFJc0lNRGQ4Um0tdW9rU1hKZHREamctOV9CRFY0U09jT2xRemd6SDVoQ1d2N1JCMA?oc=5",
-      "image": "assets/img/0xatjqx.jpg",
-      "imageKind": "photo"
-    },
-    {
       "id": "1r76a4m",
       "title": "New Beer Alert: 4 Winter Warmers and Holiday Ales",
       "source": "American Craft Beer",
@@ -183,8 +161,8 @@
       "category": "ipa-ale",
       "categoryName": "IPA & Ale",
       "related": [],
-      "score": 115.18261645833333,
-      "position": 1,
+      "score": 115.13206124999999,
+      "position": 0,
       "googleUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUdrNmVwOWlRSV94eHlmUnRRcmQ4LUJ3Y2JNeUFNeDh5YjI4WXhYZ0EzNndjeGJUbEJmZ3V4N0JFVkVabUFjVEFWdHpoVGZnQjlzdkRlZmtvVUp2ZnRoZU0xMEd0ZXZDVjJxdG9rQzlObnYzTUg5ZExDLWVvcGQwMVRHaw?oc=5",
       "image": "assets/img/1r76a4m.jpg",
       "imageKind": "photo"
@@ -199,8 +177,8 @@
       "category": "wydarzenia",
       "categoryName": "Rankingi i wydarzenia",
       "related": [],
-      "score": 107.70261645833334,
-      "position": 2,
+      "score": 107.65206125,
+      "position": 1,
       "googleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXJBNFdkaVNYWXI1clJWeENDR1BuM2QwOUswbUpFQzFQVUFMbU80T3J0T3VvVU1NeTFROWtFWk5Ob1BZanFlVEpWUHlROTRGRVpXenM4cUZoSE9LZVVvX096ZHFtTktMbmc1VEVsd2RYaVJ5MEhtUXR0NWN2OUx4TUsxOThKSWpRLTRsb3VySkZvUUZOa2ZBRXdSaE1tcnh1MFRPQTh6eFRwa3Etb3VtRmZQUy11WGc?oc=5",
       "image": "assets/img/0tfw4p0.jpg",
       "imageKind": "photo"
@@ -215,8 +193,8 @@
       "category": "wydarzenia",
       "categoryName": "Rankingi i wydarzenia",
       "related": [],
-      "score": 100.204283125,
-      "position": 4,
+      "score": 100.15372791666667,
+      "position": 3,
       "googleUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTklhTExoSTNoM29HS1pRanlzbm1XR2wzbDBrbms3MFhfaWU5NEdtT25nZC1vR1k0VF9nZmNnM0FRMklaMklPTkRIR3JOd0NINXZSbWs5a1hkREMyOTQ4djh3aUhjY2g5UUVpSzBXNkFka3c3X0FSQ25QN3BIZTdtTHhseDMtY3drS195dG9fVy1oUTNrblpFV2RicHhJZmxQS1dWRk5EdFhLbUVJZkpKRUFsdHlNUEhFM0RTaV9JN1V4WEtf?oc=5",
       "image": "assets/img/0ew9mo7-logo.png",
       "imageKind": "logo"
@@ -226,16 +204,15 @@
       "title": "Newcastle United teams up with local brewery to launch club-branded beers",
       "source": "Chronicle Live",
       "sourceUrl": "https://www.chroniclelive.co.uk",
-      "url": "https://www.chroniclelive.co.uk/whats-on/whats-on-news/newcastle-united-teams-up-local-35035092",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTXlneGpxbTNpRHpSamtzYkt5VEhVcWprWkpITmw2N0RRaUEyb1lQN0dxSlAzNXo2MTdqZVRyOFp4SndZaGF4dGJuU1FJUlR4VFV4bnR2LTZ5aTVmd20zZExUSlJnYnZvSTlBaC1RQkxNaXNrVEpuR1dXbzVMLVVnVkp3Q1JmakcwQkZPcm9wTHdGWkt5MmxuZmZhZ9IBoAFBVV95cUxOX1ZGMXNzdUw5YkdWMVJTbXNfQkpmWjBObE1veWl6Mi1aZDhhaWVwdW5KTmZtRy1pTG9GdlF6cE5DSFZQNW0wZU1qa2hTRC10bUViTzM0TVVQbVRrUXpKWVFSZks5ZlJSa0hRUmk4OUR6N0NPTXAzUFdnN1VjallPRnRJX0JxX01NczlsZV9jWXFRMGFYR0RNYzJuSHQ5OTB5?oc=5",
       "publishedAt": "2026-12-10T17:02:00.000Z",
       "category": "premiery",
       "categoryName": "Premiery",
       "related": [],
-      "score": 96.804283125,
-      "position": 10,
-      "googleUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTXlneGpxbTNpRHpSamtzYkt5VEhVcWprWkpITmw2N0RRaUEyb1lQN0dxSlAzNXo2MTdqZVRyOFp4SndZaGF4dGJuU1FJUlR4VFV4bnR2LTZ5aTVmd20zZExUSlJnYnZvSTlBaC1RQkxNaXNrVEpuR1dXbzVMLVVnVkp3Q1JmakcwQkZPcm9wTHdGWkt5MmxuZmZhZ9IBoAFBVV95cUxOX1ZGMXNzdUw5YkdWMVJTbXNfQkpmWjBObE1veWl6Mi1aZDhhaWVwdW5KTmZtRy1pTG9GdlF6cE5DSFZQNW0wZU1qa2hTRC10bUViTzM0TVVQbVRrUXpKWVFSZks5ZlJSa0hRUmk4OUR6N0NPTXAzUFdnN1VjallPRnRJX0JxX01NczlsZV9jWXFRMGFYR0RNYzJuSHQ5OTB5?oc=5",
-      "image": "assets/img/1wox64g.png",
-      "imageKind": "photo"
+      "score": 96.75372791666666,
+      "position": 8,
+      "image": "assets/img/1wox64g-logo.png",
+      "imageKind": "logo"
     },
     {
       "id": "12wtzpl",
@@ -247,8 +224,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 95.71782479166667,
-      "position": 3,
+      "score": 95.66726958333334,
+      "position": 2,
       "googleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoSWtDbWdWTWhDZ2t1TTZsakx6TGhKaUtSN3RYMnJKbFFIenRzcVBob3c0UjhTaExEU2dZOXotRVZXVTBZMTRMUi1ZZUxWcWZ6ZGExZkE1STJKRDdhNVZtcE1hTXktV3ZmQ3VhcA?oc=5",
       "image": "assets/img/12wtzpl.webp",
       "imageKind": "photo"
@@ -263,123 +240,85 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 88.15949145833333,
-      "position": 5,
+      "score": 88.10893625,
+      "position": 4,
       "googleUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmhyZG5DZWtFUG1pVXFUdEZzaG5HaEMxLVYwSlhnSzlBblpSX1ZWZklOVUExUy1IeDZ4T0dJdkE3MnRxYzZTTlRNV1UyNGhfOHhTWlBnTmRueHB2U1hsdUU1WmYxYVNvZnNKa1hsRkNMelIzMWkzekNRak9BZzhrOFh3akVoM1JoYWl1Rg?oc=5",
       "image": "assets/img/0mi7x6z.jpg",
       "imageKind": "photo"
-    },
-    {
-      "id": "1e4v7wm",
-      "title": "An Award-Winning Virginia Brewery Shut Its Doors Without Warning After Nearly 12 Years",
-      "source": "NewsBreak: Local News & Alerts",
-      "sourceUrl": "https://www.newsbreak.com",
-      "url": "https://www.newsbreak.com/tabby-s-pantry-388625550/5061130685640-an-award-winning-virginia-brewery-shut-its-doors-without-warning-after-nearly-12-years",
-      "publishedAt": "2026-12-10T20:03:03.000Z",
-      "category": "wydarzenia",
-      "categoryName": "Rankingi i wydarzenia",
-      "related": [],
-      "score": 87.067408125,
-      "position": 8,
-      "googleUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVWhUQTFzck5QTGIyUUJtcV9aV3VzaHFOMEM4VUp0M3VEdmZFX3FZc1IwYXU2bGs2YzRlWkt0RXhIanVyMWdhQmlEaEJIcVA1NzZ6VHQyc1dBY3ZPM1lfblB1SEw3UGQwV1kyOUc0ak5LTlVzem8zUkVBajFXczZNd0xxYUFJTXJObmU3Ym1rTG1zOTIzSUpaYUlyRVJDMVZVSl9SSW9US3NuMjZKMHN0ZWpHSDhMSUhLNXNBWUlnM2ItRjJQRUtPSG40d0lXZE5PcmhJOURMMGdCSFU0bnFPMXRoMUh0dw?oc=5",
-      "image": "assets/img/1e4v7wm.jpg",
-      "imageKind": "photo"
-    },
-    {
-      "id": "13ndk65",
-      "title": "National success for two family-run independent Harrogate beer makers in SIBA awards",
-      "source": "Harrogate Advertiser",
-      "sourceUrl": "https://www.harrogateadvertiser.co.uk",
-      "url": "https://www.harrogateadvertiser.co.uk/news/harrogates-indie-brewers-among-best-in-the-uk-in-high-profile-awards-9498346",
-      "publishedAt": "2026-12-10T15:01:00.000Z",
-      "category": "wydarzenia",
-      "categoryName": "Rankingi i wydarzenia",
-      "related": [],
-      "score": 83.291783125,
-      "position": 12,
-      "googleUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeVhOQlN4Tzh3ZVdHR0tLWkJHV0RtNHEtQm1zNGZiUlVqUkI2LU5MczRFbl9HRkFMTGdJX2I5dFV1TDIxYW5IS0VEaW5Xb2xKeFJWUWdCRzNCb3hjaHR5Tkh4TzhnXzR1MVRGR2tuR185SFQweW5BdlRsUThuM2FzdGtBRHVsaEtTRXBMNnJqbElEVFhyUGxyVnFrSmhQWHhHTlMyVFBDUmROSDctOERUMVV0MGdSRFB5Q2lv?oc=5",
-      "image": "assets/img/13ndk65-logo.png",
-      "imageKind": "logo"
     },
     {
       "id": "1vvjmiv",
       "title": "12 Winter And Holiday Beers, Ranked",
       "source": "Tasting Table",
       "sourceUrl": "https://www.tastingtable.com",
-      "url": "https://www.tastingtable.com/2341925/best-winter-holiday-beers-ranked/",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBVU9ua3hBWHFKVjlKR3EyTU9CckhibG5vZ3ZmRkRsbHVlX1BOM0w5U1dQN0pXSnlrQWplNThkOEs5Ni1hdDlVdjVfSkh6NGxmLWVNZVRVT3d4TVpGb3BkbGtEUFlQNEFhbnBjeXhOenNpbHZKTFNWQVhn?oc=5",
       "publishedAt": "2026-12-10T17:20:00.000Z",
       "category": "wydarzenia",
       "categoryName": "Rankingi i wydarzenia",
       "related": [],
-      "score": 81.029283125,
-      "position": 9,
-      "googleUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBVU9ua3hBWHFKVjlKR3EyTU9CckhibG5vZ3ZmRkRsbHVlX1BOM0w5U1dQN0pXSnlrQWplNThkOEs5Ni1hdDlVdjVfSkh6NGxmLWVNZVRVT3d4TVpGb3BkbGtEUFlQNEFhbnBjeXhOenNpbHZKTFNWQVhn?oc=5",
-      "image": "assets/img/1vvjmiv.jpg",
-      "imageKind": "photo"
+      "score": 80.97872791666667,
+      "position": 7,
+      "image": "assets/img/1vvjmiv-logo.png",
+      "imageKind": "logo"
     },
     {
       "id": "0swxj9b",
       "title": "Average Gross Profit From Beer Fell 5% at U.S. Craft Breweries From 2024 to 2026",
       "source": "Vinetur",
       "sourceUrl": "https://www.vinetur.com",
-      "url": "https://www.vinetur.com/en/20261210113017/average-gross-profit-from-beer-fell-5-at-us-craft-breweries-from-2024-to-2026.html",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUjNueXpTWkk5cFM5ZFBJRDZxakJ0UW9WMXZ4eUFRQ05SY2dzc1l3a1lsdDF5eWFsUmJrcGNrbXZqdTc4N05JWGF6d1BWWWFxWUctYVJhQWV4Z285WjlJbzRHS1praXNLUllVYWtZandjV0EwZEJGUF9rOHRMbjhOalFpOE85QjMxcUdNdWoyeWprampKYzVycTBJQ2U0WFdwb0FBeGozVndUaHJBYWU3YUg0a19sT1ZNRXFqTENKUkdrZ9IBxwFBVV95cUxNalU4UnBPd2IwTlJ3dXdiVTAtdEw0QklRNVVseFhuTk9wWkU3Y2ZiczJSTTN5d3lCbEJwaWZ1T3pGeW1rSGN0U1hZY2M1aXVwYjNpc0lPci1BSWdleFVNbGEwcEZCRUs4TVNhV3hmcWNxeUhHVlRZRUZXSDg1YTI4MWtJSm8zcG5xXzU4NXpDS0RBTDd0VkFlUmFvdzUzanprTWs1cThoTGtDSlZ6VFhuc3pnOWZObEk0SWsxMDQ3bmlITzI0Xzhz?oc=5",
       "publishedAt": "2026-12-10T22:10:08.000Z",
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 80.65594979166667,
-      "position": 6,
-      "googleUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUjNueXpTWkk5cFM5ZFBJRDZxakJ0UW9WMXZ4eUFRQ05SY2dzc1l3a1lsdDF5eWFsUmJrcGNrbXZqdTc4N05JWGF6d1BWWWFxWUctYVJhQWV4Z285WjlJbzRHS1praXNLUllVYWtZandjV0EwZEJGUF9rOHRMbjhOalFpOE85QjMxcUdNdWoyeWprampKYzVycTBJQ2U0WFdwb0FBeGozVndUaHJBYWU3YUg0a19sT1ZNRXFqTENKUkdrZ9IBxwFBVV95cUxNalU4UnBPd2IwTlJ3dXdiVTAtdEw0QklRNVVseFhuTk9wWkU3Y2ZiczJSTTN5d3lCbEJwaWZ1T3pGeW1rSGN0U1hZY2M1aXVwYjNpc0lPci1BSWdleFVNbGEwcEZCRUs4TVNhV3hmcWNxeUhHVlRZRUZXSDg1YTI4MWtJSm8zcG5xXzU4NXpDS0RBTDd0VkFlUmFvdzUzanprTWs1cThoTGtDSlZ6VFhuc3pnOWZObEk0SWsxMDQ3bmlITzI0Xzhz?oc=5",
-      "image": "assets/img/0swxj9b.jpg",
-      "imageKind": "photo"
+      "score": 80.60539458333334,
+      "position": 5,
+      "image": "assets/img/0swxj9b-logo.png",
+      "imageKind": "logo"
     },
     {
       "id": "0iqc5ig",
       "title": "Stockholm’s new beer hall: here’s the restaurant line-up",
       "source": "Time Out Worldwide",
       "sourceUrl": "https://www.timeout.com",
-      "url": "https://www.timeout.com/stockholm/news/here-are-all-the-restaurants-at-stockholms-new-beer-hall-graend-121026",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd0xLMV9BQ2RESS1VblRfdTZHMVR3N3FPd0dreTlBN0Z3WEZXdlM2Qm52Qmx1V2FhczFvcU1mTVZJOEN1aXNHSnBoTEtTYUg4bWs3Ujc1VWNoSDV4cllxVUdBQW1oNFZyOU1JLVpfbERxbzYyOEJxTlEwNUp3V2xVaTdtRXhKT1dQRUpscXJoMG5zUmtkWUw1SDN6WXFjN2RRWDBXbnV6ejhnRFBiMFE?oc=5",
       "publishedAt": "2026-12-10T21:14:16.000Z",
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 79.95761645833333,
-      "position": 7,
-      "googleUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd0xLMV9BQ2RESS1VblRfdTZHMVR3N3FPd0dreTlBN0Z3WEZXdlM2Qm52Qmx1V2FhczFvcU1mTVZJOEN1aXNHSnBoTEtTYUg4bWs3Ujc1VWNoSDV4cllxVUdBQW1oNFZyOU1JLVpfbERxbzYyOEJxTlEwNUp3V2xVaTdtRXhKT1dQRUpscXJoMG5zUmtkWUw1SDN6WXFjN2RRWDBXbnV6ejhnRFBiMFE?oc=5",
-      "image": "assets/img/0iqc5ig.jpg",
-      "imageKind": "photo"
+      "score": 79.90706125,
+      "position": 6,
+      "image": null
     },
     {
       "id": "0rhuvwa",
       "title": "Why Small Breweries Are Becoming Hubs for Local Communities in 2026",
       "source": "American Craft Beer",
       "sourceUrl": "https://www.americancraftbeer.com",
-      "url": "https://www.americancraftbeer.com/how-neighborhood-breweries-bring-local-communities-together/",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVWtGN0llYXlTSzdUWmZDOW54NDh3ZHBWY2FUbW9DaU1WcXdqWTdVdUlIbGIzLS1kY1M2Q0JDQjFjSk9aTUU2MFA5RldrX2NXT2NxZ1p0LWx6YnRObWh2XzdVSmhmUVpDX2Z2Q3hfWi15MVQ1UjVxVnVMa2g0LUpJRTd5bkllelpsd2UzREN3NmVMRTA2WkpmVkNn?oc=5",
       "publishedAt": "2026-12-10T17:00:17.000Z",
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 76.78282479166667,
-      "position": 11,
-      "googleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVWtGN0llYXlTSzdUWmZDOW54NDh3ZHBWY2FUbW9DaU1WcXdqWTdVdUlIbGIzLS1kY1M2Q0JDQjFjSk9aTUU2MFA5RldrX2NXT2NxZ1p0LWx6YnRObWh2XzdVSmhmUVpDX2Z2Q3hfWi15MVQ1UjVxVnVMa2g0LUpJRTd5bkllelpsd2UzREN3NmVMRTA2WkpmVkNn?oc=5",
-      "image": "assets/img/0rhuvwa.jpg",
-      "imageKind": "photo"
+      "score": 76.73226958333333,
+      "position": 9,
+      "image": "assets/img/0rhuvwa-logo.png",
+      "imageKind": "logo"
     },
     {
       "id": "1wt1l44",
       "title": "2026: A Difficult Year For Craft Beer",
       "source": "American Craft Beer",
       "sourceUrl": "https://www.americancraftbeer.com",
-      "url": "https://www.americancraftbeer.com/us-craft-beer-industry-2026/",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xVl9nVUlXTzhaNnhPdTNpNU9waGdCQlg4VmJEVjJiRGt3S3laalRoNlZqaHAyR1RhWVNWRkl0aXRqQl9TV0c1LTcxWUhsSWJTUFpxb0ZGV1V2WXRwTmwwdk5SVnlwU2x5LTg5dlJ0QQ?oc=5",
       "publishedAt": "2026-12-10T08:20:15.000Z",
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 70.282408125,
-      "position": 13,
-      "googleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xVl9nVUlXTzhaNnhPdTNpNU9waGdCQlg4VmJEVjJiRGt3S3laalRoNlZqaHAyR1RhWVNWRkl0aXRqQl9TV0c1LTcxWUhsSWJTUFpxb0ZGV1V2WXRwTmwwdk5SVnlwU2x5LTg5dlJ0QQ?oc=5",
-      "image": "assets/img/1wt1l44.jpg",
-      "imageKind": "photo"
+      "score": 70.23185291666667,
+      "position": 10,
+      "image": "assets/img/1wt1l44-logo.png",
+      "imageKind": "logo"
     },
     {
       "id": "19v39ec",
@@ -391,8 +330,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 68.16074145833333,
-      "position": 14,
+      "score": 68.11018625,
+      "position": 11,
       "googleUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV0puelBpTUlvV0cyUlZTLXlEN0FVTVpjZ184SlNJYTUxblNmOVhJS29yNHNhVVFkUlc4TTk0UDdQY0tRZkhRYkt6RkVZcHFDeUFzWmNiX1JlaXltRXhlWUotcXRaVDRyaXF2TDVTZzR5RGNkSnlnUEhlQ29IVXVzZXdB?oc=5",
       "image": "assets/img/19v39ec.jpg",
       "imageKind": "photo"
@@ -407,8 +346,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 67.37469979166667,
-      "position": 15,
+      "score": 67.32414458333334,
+      "position": 12,
       "image": null
     },
     {
@@ -421,8 +360,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 63.091783125000006,
-      "position": 16,
+      "score": 63.04122791666667,
+      "position": 13,
       "image": null
     },
     {
@@ -435,8 +374,8 @@
       "category": "wydarzenia",
       "categoryName": "Rankingi i wydarzenia",
       "related": [],
-      "score": 62.12782479166666,
-      "position": 20,
+      "score": 62.07726958333333,
+      "position": 17,
       "googleUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzJlNHVOcFNMTU9KbmZKdlVOSEFKTzF2UGI3WkhDU0RtR2RfZ3QzOW9vdG4zekJidWJKbUo5SGRDT21DbnJoVDVmUlo1VkJuQm5YWXRZN1B6WXBsNHlZSHpXV0ViWEhTRDAtWUVuNjd4SGNQeFVvMnBXN1RRSUlPcHdxZjdMd0hsU0ltbk4wY3Y0UklDUUN1Q2pwWUxaREJGVlJqNS1UYU1SdUlHd05Pbw?oc=5",
       "image": "assets/img/1mohg40.webp",
       "imageKind": "photo"
@@ -451,8 +390,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 60.31886645833333,
-      "position": 17,
+      "score": 60.268311250000004,
+      "position": 14,
       "image": null
     },
     {
@@ -465,8 +404,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 58.80657479166666,
-      "position": 18,
+      "score": 58.75601958333333,
+      "position": 15,
       "image": null
     },
     {
@@ -479,8 +418,8 @@
       "category": "ipa-ale",
       "categoryName": "IPA & Ale",
       "related": [],
-      "score": 53.42824145833333,
-      "position": 22,
+      "score": 53.37768625,
+      "position": 19,
       "googleUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mQ1FSam9RVngwOEdBV05GdWtHWW5MR3U0UmhNTWl1SFRfT3NGWjFSRXhmVXBQUDRWVm54UjVEaGM1TEVYdVZmR3JPNmYwQkJEYkVyWDU3YVd4OFVaZ29uLVJZX2l1S19UMzZycUxPaXdjQUJ2eVpGNmRBWk0?oc=5",
       "image": "assets/img/01ju7qg-logo.png",
       "imageKind": "logo"
@@ -495,8 +434,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 52.029283125000006,
-      "position": 19,
+      "score": 51.97872791666667,
+      "position": 16,
       "image": null
     },
     {
@@ -509,8 +448,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 46.92928312500001,
-      "position": 21,
+      "score": 46.87872791666666,
+      "position": 18,
       "image": null
     },
     {
@@ -523,8 +462,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 41.53136645833334,
-      "position": 24,
+      "score": 41.48081124999999,
+      "position": 21,
       "image": null
     },
     {
@@ -537,8 +476,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 40.70053312499999,
-      "position": 25,
+      "score": 40.64997791666667,
+      "position": 22,
       "image": null
     },
     {
@@ -551,8 +490,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 39.841783125000006,
-      "position": 26,
+      "score": 39.79122791666667,
+      "position": 23,
       "image": null
     },
     {
@@ -565,8 +504,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 39.63324145833333,
-      "position": 23,
+      "score": 39.582686249999995,
+      "position": 20,
       "image": null
     },
     {
@@ -579,8 +518,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 38.82928312499999,
-      "position": 27,
+      "score": 38.77872791666667,
+      "position": 24,
       "image": null
     },
     {
@@ -593,8 +532,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 38.56094979166667,
-      "position": 28,
+      "score": 38.51039458333334,
+      "position": 25,
       "image": null
     },
     {
@@ -607,8 +546,8 @@
       "category": "premiery",
       "categoryName": "Premiery",
       "related": [],
-      "score": 37.82844979166667,
-      "position": 29,
+      "score": 37.777894583333335,
+      "position": 26,
       "googleUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNHlmZmpVVUctV0RzZ29oX09YRW9VQjhWYVlhRUlNRmVILThWQmxEOTJPZEpoSnFIWEZCZy1WcENOQ3dYMWs4VFdPbkhjTzJ6WDdqRTQ2cTQtWmY3UEI5SGg4MlBnbWlTSkIyenJNTkdGdU82YzZHQktUektIa3pjOUg1c0ZsVlZlSnMyQl9GUE5HQkJpTUg0LVdiV0FMZXBpRXB3?oc=5",
       "image": "assets/img/0dt3zbe.webp",
       "imageKind": "photo"
@@ -624,7 +563,7 @@
       "categoryName": "Premiery",
       "related": [],
       "score": 32,
-      "position": 35,
+      "position": 32,
       "googleUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLXB4Q2Jwa1FtTXFwd0tCbWpFN1k2anR4R3pGX1c1VDU2dFM4YTlQMnFrY0I0WTlHZ0E4bkZYbDl1X1ZxOTIyRUZJekVtVndkOC05T2tIb3M4c1JNaUhRSWpNN1VseWtlQXV4YnBYRml2RWlhT2tHekZsUERSY25GSE5xZlFVNTZpRWtSc3REQzd3OGdudC1vUEpuRFJGRHluTWJqc3NxcUZsYngx0gHQAUFVX3lxTE9VRXV6NEtHYlhHTjRTcmlTVmhkanBmMnpOODhxMEdZdUprUTg3N1ZQbGxPcXd1VDJOUEswVUY2Z0dDQjgzcXpQNnF6eTlPV2ZRSTFLXzAzUG9WdVExR2tXV3d5b1dOQnJ4akNNWWFTY2hxbVZ6eGE1OVR5eklLMmxySnFlcFBreHRtbmpXRXZFaHpXUkE5TU1Oc3dXUWVGY3loaHhpTDJxSUNzZTZuTUhiUmRidVdBblpZTTZEamNNaUpkT3QwUTdKaTZGcEJqSDU?oc=5",
       "image": "assets/img/0ma6vq1.webp",
       "imageKind": "photo"
@@ -639,9 +578,10 @@
       "category": "wydarzenia",
       "categoryName": "Rankingi i wydarzenia",
       "related": [],
-      "score": 29.239074791666667,
-      "position": 31,
-      "image": null
+      "score": 29.18851958333333,
+      "position": 28,
+      "image": "assets/img/0zerk1y-logo.png",
+      "imageKind": "logo"
     },
     {
       "id": "0u9icjp",
@@ -653,8 +593,8 @@
       "category": "swiat-piwa",
       "categoryName": "Świat piwa",
       "related": [],
-      "score": 20.582199791666667,
-      "position": 30,
+      "score": 20.531644583333332,
+      "position": 27,
       "image": null
     },
     {
@@ -668,7 +608,7 @@
       "categoryName": "IPA & Ale",
       "related": [],
       "score": 19,
-      "position": 34,
+      "position": 31,
       "googleUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2dGNWtmUzEySjJOTE5GbURkVlY2eFdNbW55czQyZUhlZzZ3d1JTTTVteUgxRDhQMnYtRTBTRDI3a1ZpQ0gtZ1NhTjlRTnVIbFItN0MzUEFxcUlwLTFXTWdyNUdoSzFzcDl0WnJsUlptZHVHR2FnalVpNVZobklLYzZzSTladDV3YnRtQkZtSTJkR1lkSGhzTTBMalhDcHZBVkszZzFxZVg2UHRQUWpsS3g4N2xhVVgxZ04w?oc=5",
       "image": "assets/img/0ul9m53.jpg",
       "imageKind": "photo"
@@ -684,7 +624,7 @@
       "categoryName": "Świat piwa",
       "related": [],
       "score": 12,
-      "position": 32,
+      "position": 29,
       "image": null
     },
     {
@@ -698,7 +638,7 @@
       "categoryName": "Świat piwa",
       "related": [],
       "score": 12,
-      "position": 33,
+      "position": 30,
       "image": null
     }
   ]
